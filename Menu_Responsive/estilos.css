@@ -1,0 +1,237 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #1e293b;
+}
+
+/* ENCABEZADO */
+header {
+    background: #163b70;
+    padding: 18px 7%;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #60d5ff;
+}
+
+/* MENÚ */
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #60d5ff;
+}
+
+/* BOTÓN HAMBURGUESA */
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* PORTADA */
+.inicio {
+    background: linear-gradient(120deg, #163b70, #2878c8);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.inicio h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: #60d5ff;
+    color: #163b70;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background: white;
+}
+
+/* SECCIONES */
+section {
+    padding: 65px 7%;
+    scroll-margin-top: 85px;
+}
+
+.titulo {
+    text-align: center;
+    color: #163b70;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.descripcion {
+    text-align: center;
+    color: #64748b;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* TARJETAS */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.icono {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    color: #163b70;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* RECURSOS */
+.recursos {
+    background: #e5efff;
+}
+
+.lista {
+    max-width: 600px;
+    margin: auto;
+    line-height: 2.5;
+    font-size: 18px;
+}
+
+/* CONTACTO */
+.contacto {
+    text-align: center;
+    line-height: 2;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: #163b70;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE: CELULARES */
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        padding-top: 15px;
+    }
+
+    .menu.activo {
+        display: flex;
+    }
+
+    .menu li {
+        width: 100%;
+    }
+
+    .menu a {
+        display: block;
+        padding: 15px 5px;
+        border-top: 1px solid #ffffff30;
+    }
+
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio h1 {
+        font-size: 30px;
+    }
+
+    .inicio p {
+        font-size: 16px;
+    }
+}
+
+/* RESPONSIVE: TABLETS */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .contenedor {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        gap: 15px;
+    }
+}
